@@ -1,0 +1,404 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.42,0:00:03.42,Default,,0,0,0,,Water.
+Dialogue: 0,0:00:04.78,0:00:05.78,Default,,0,0,0,,Earth.
+Dialogue: 0,0:00:06.58,0:00:07.58,Default,,0,0,0,,Fire.
+Dialogue: 0,0:00:08.62,0:00:09.62,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:10.74,0:00:14.54,Default,,0,0,0,,Long ago, the four nations\Nlived together in harmony.
+Dialogue: 0,0:00:14.78,0:00:18.02,Default,,0,0,0,,Then, everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:18.86,0:00:21.58,Default,,0,0,0,,Only the Avatar,\Nmaster of all four elements,
+Dialogue: 0,0:00:21.66,0:00:22.82,Default,,0,0,0,,could stop them.
+Dialogue: 0,0:00:22.90,0:00:25.62,Default,,0,0,0,,But when the world needed him most,\Nhe vanished.
+Dialogue: 0,0:00:26.22,0:00:28.58,Default,,0,0,0,,A hundred years passed,\Nand my brother and I discovered
+Dialogue: 0,0:00:28.66,0:00:31.54,Default,,0,0,0,,the new Avatar, an airbender named Aang.
+Dialogue: 0,0:00:31.62,0:00:33.74,Default,,0,0,0,,And although\Nhis airbending skills are great,
+Dialogue: 0,0:00:33.82,0:00:35.98,Default,,0,0,0,,he has a lot to learn\Nbefore he's ready to save anyone.
+Dialogue: 0,0:00:36.10,0:00:37.26,Default,,0,0,0,,Oof!
+Dialogue: 0,0:00:37.34,0:00:40.38,Default,,0,0,0,,But I believe Aang can save the world.
+Dialogue: 0,0:00:40.74,0:00:42.66,Default,,0,0,0,,♪
+Dialogue: 0,0:00:48.46,0:00:50.06,Default,,0,0,0,,Sokka's your name, right?
+Dialogue: 0,0:00:50.14,0:00:53.46,Default,,0,0,0,,My favorite prisoner used\Nto mention you all the time.
+Dialogue: 0,0:00:53.54,0:00:56.22,Default,,0,0,0,,She was convinced you were\Ngoing to come rescue her.
+Dialogue: 0,0:00:56.30,0:00:59.10,Default,,0,0,0,,Of course, you never came,\Nand she gave up on you.
+Dialogue: 0,0:01:00.42,0:01:03.18,Default,,0,0,0,,Where is Suki?
+Dialogue: 0,0:01:03.50,0:01:05.14,Default,,0,0,0,,How are we all gonna escape?
+Dialogue: 0,0:01:05.22,0:01:07.54,Default,,0,0,0,,We're not. You kids have to leave.
+Dialogue: 0,0:01:07.62,0:01:09.54,Default,,0,0,0,,You have to escape on Appa together.
+Dialogue: 0,0:01:09.62,0:01:10.62,Default,,0,0,0,,Goodbye, Dad.
+Dialogue: 0,0:01:10.70,0:01:13.82,Default,,0,0,0,,We won't be apart\Nfor too long this time. I promise.
+Dialogue: 0,0:01:20.02,0:01:21.10,Default,,0,0,0,,♪
+Dialogue: 0,0:01:22.54,0:01:24.02,Default,,0,0,0,,No one can make tea like Uncle.
+Dialogue: 0,0:01:24.10,0:01:26.10,Default,,0,0,0,,But, hopefully, I learned a thing or two.
+Dialogue: 0,0:01:26.18,0:01:28.42,Default,,0,0,0,,Would you like to hear\NUncle's favorite tea joke?
+Dialogue: 0,0:01:28.50,0:01:29.62,Default,,0,0,0,,- Sure.\N- I like jokes.
+Dialogue: 0,0:01:29.70,0:01:30.78,Default,,0,0,0,,Bring it!
+Dialogue: 0,0:01:31.58,0:01:33.94,Default,,0,0,0,,Okay, well, I can't\Nremember how it starts,
+Dialogue: 0,0:01:34.02,0:01:37.58,Default,,0,0,0,,but the punchline is\N"Leaf me alone. I'm bushed!"
+Dialogue: 0,0:01:42.30,0:01:44.66,Default,,0,0,0,,Well, it's funnier when Uncle tells it.
+Dialogue: 0,0:01:44.74,0:01:45.74,Default,,0,0,0,,Right.
+Dialogue: 0,0:01:45.82,0:01:48.26,Default,,0,0,0,,Maybe that's because he\Nremembers the whole thing.
+Dialogue: 0,0:01:54.34,0:01:56.54,Default,,0,0,0,,It's nice to get a\Nchance to relax a little.
+Dialogue: 0,0:01:56.62,0:01:58.10,Default,,0,0,0,,It hardly ever happens.
+Dialogue: 0,0:02:03.54,0:02:05.50,Default,,0,0,0,,Hey, can I talk to you for a second?
+Dialogue: 0,0:02:10.94,0:02:12.38,Default,,0,0,0,,So what's up?
+Dialogue: 0,0:02:12.46,0:02:15.34,Default,,0,0,0,,If someone was\Ncaptured by the Fire Nation,
+Dialogue: 0,0:02:15.42,0:02:16.78,Default,,0,0,0,,where would they be taken?
+Dialogue: 0,0:02:16.86,0:02:18.90,Default,,0,0,0,,What do you mean? Who was captured?
+Dialogue: 0,0:02:18.98,0:02:22.34,Default,,0,0,0,,When the invasion plan failed,\Nsome of our troops were taken.
+Dialogue: 0,0:02:22.42,0:02:24.46,Default,,0,0,0,,I just want to know where they might be.
+Dialogue: 0,0:02:24.54,0:02:25.66,Default,,0,0,0,,I can't tell you.
+Dialogue: 0,0:02:25.74,0:02:26.86,Default,,0,0,0,,What? Why not?
+Dialogue: 0,0:02:26.94,0:02:30.18,Default,,0,0,0,,Trust me. Knowing will just\Nmake you feel worse.
+Dialogue: 0,0:02:31.14,0:02:34.14,Default,,0,0,0,,It's my dad. He was captured, too.
+Dialogue: 0,0:02:34.22,0:02:36.06,Default,,0,0,0,,I need to know what I put him through.
+Dialogue: 0,0:02:36.14,0:02:38.62,Default,,0,0,0,,-It's not good, Sokka.\N-Please.
+Dialogue: 0,0:02:39.26,0:02:42.62,Default,,0,0,0,,My guess is they were taken\Nto the Boiling Rock.
+Dialogue: 0,0:02:42.70,0:02:43.70,Default,,0,0,0,,What's that?
+Dialogue: 0,0:02:43.78,0:02:45.94,Default,,0,0,0,,The highest-security\Nprison in the Fire Nation.
+Dialogue: 0,0:02:46.82,0:02:49.78,Default,,0,0,0,,It's on an island\Nin the middle of the boiling lake.
+Dialogue: 0,0:02:49.86,0:02:52.66,Default,,0,0,0,,-It's inescapable.\N-So where is this place?
+Dialogue: 0,0:02:52.74,0:02:55.34,Default,,0,0,0,,Why do you need to know?\NWhat are you planning?
+Dialogue: 0,0:02:55.42,0:02:56.42,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:02:57.26,0:02:59.10,Default,,0,0,0,,Boy, you're so paranoid.
+Dialogue: 0,0:02:59.18,0:03:01.42,Default,,0,0,0,,It's in the middle of a volcano
+Dialogue: 0,0:03:01.50,0:03:03.66,Default,,0,0,0,,between here and the Fire Nation.
+Dialogue: 0,0:03:03.74,0:03:06.50,Default,,0,0,0,,You guys actually flew right\Npast it on the way here.
+Dialogue: 0,0:03:06.58,0:03:08.70,Default,,0,0,0,,Thanks, Zuko.
+Dialogue: 0,0:03:08.78,0:03:11.14,Default,,0,0,0,,Just knowing makes me feel better.
+Dialogue: 0,0:03:11.22,0:03:13.42,Default,,0,0,0,,Yeah, I'm sure it does.
+Dialogue: 0,0:03:18.06,0:03:19.82,Default,,0,0,0,,♪
+Dialogue: 0,0:03:34.18,0:03:35.30,Default,,0,0,0,,Shh!
+Dialogue: 0,0:03:38.46,0:03:40.02,Default,,0,0,0,,Not up to anything?
+Dialogue: 0,0:03:43.06,0:03:44.66,Default,,0,0,0,,Fine, you caught me.
+Dialogue: 0,0:03:44.74,0:03:47.02,Default,,0,0,0,,I'm gonna rescue my dad. You happy now?
+Dialogue: 0,0:03:47.10,0:03:48.66,Default,,0,0,0,,I'm never happy.
+Dialogue: 0,0:03:48.74,0:03:52.50,Default,,0,0,0,,Look, I have to do this.\NThe invasion plan was my idea.
+Dialogue: 0,0:03:52.58,0:03:55.38,Default,,0,0,0,,It was my decision to stay\Nwhen things were going wrong.
+Dialogue: 0,0:03:55.46,0:03:58.62,Default,,0,0,0,,It's my mistake,\Nand it's my job to fix it.
+Dialogue: 0,0:03:58.70,0:04:02.10,Default,,0,0,0,,I have to regain my honor.\NYou can't stop me, Zuko.
+Dialogue: 0,0:04:03.14,0:04:06.58,Default,,0,0,0,,You need to regain your honor?\NBelieve me, I get it.
+Dialogue: 0,0:04:06.66,0:04:07.94,Default,,0,0,0,,I'm going with you.
+Dialogue: 0,0:04:08.02,0:04:10.62,Default,,0,0,0,,No! I have to do this alone.
+Dialogue: 0,0:04:10.70,0:04:13.22,Default,,0,0,0,,How are you going to get there? On Appa?
+Dialogue: 0,0:04:13.30,0:04:16.50,Default,,0,0,0,,Last time I checked, prisons\Ndon't have bison daycares.
+Dialogue: 0,0:04:19.22,0:04:20.86,Default,,0,0,0,,We'll take my war balloon.
+Dialogue: 0,0:04:35.74,0:04:36.86,Default,,0,0,0,,What does it say?
+Dialogue: 0,0:04:36.98,0:04:38.82,Default,,0,0,0,,"Need meat. Gone fishing.
+Dialogue: 0,0:04:38.90,0:04:40.62,Default,,0,0,0,,"Back in a few days. Sokka and Zuko."
+Dialogue: 0,0:04:41.78,0:04:42.98,Default,,0,0,0,,"One more thing.
+Dialogue: 0,0:04:43.06,0:04:45.26,Default,,0,0,0,,"Aang, practice your firebending\Nwhile I'm gone.
+Dialogue: 0,0:04:45.38,0:04:47.78,Default,,0,0,0,,"Do 20 sets of fire fists\Nand 10 hop squats
+Dialogue: 0,0:04:47.86,0:04:49.78,Default,,0,0,0,,"every time you hear a badger frog croak.
+Dialogue: 0,0:04:49.86,0:04:50.86,Default,,0,0,0,,"Zuko."
+Dialogue: 0,0:04:53.42,0:04:55.82,Default,,0,0,0,,Nobody else has homework.
+Dialogue: 0,0:04:58.98,0:05:02.50,Default,,0,0,0,,One hop squat, two hop squat,\Nthree hop squat, four hop squat...
+Dialogue: 0,0:05:15.74,0:05:17.30,Default,,0,0,0,,Pretty clouds.
+Dialogue: 0,0:05:17.38,0:05:19.26,Default,,0,0,0,,Yeah, fluffy.
+Dialogue: 0,0:05:23.66,0:05:24.66,Default,,0,0,0,,What?
+Dialogue: 0,0:05:24.74,0:05:27.06,Default,,0,0,0,,What? I didn't say anything.
+Dialogue: 0,0:05:28.38,0:05:31.26,Default,,0,0,0,,You know, a friend of mine\Nactually designed these war balloons.
+Dialogue: 0,0:05:31.34,0:05:32.42,Default,,0,0,0,,No kidding.
+Dialogue: 0,0:05:32.50,0:05:35.82,Default,,0,0,0,,Yup. A balloon, but for war.
+Dialogue: 0,0:05:35.90,0:05:38.90,Default,,0,0,0,,If there's one thing my\Ndad's good at, it's war.
+Dialogue: 0,0:05:38.98,0:05:41.10,Default,,0,0,0,,Yeah, it seems to run in the family.
+Dialogue: 0,0:05:41.18,0:05:42.18,Default,,0,0,0,,Hey, hold on.
+Dialogue: 0,0:05:42.26,0:05:44.02,Default,,0,0,0,,Not everyone in my family is like that.
+Dialogue: 0,0:05:44.10,0:05:46.14,Default,,0,0,0,,I know, I know. You've changed.
+Dialogue: 0,0:05:46.58,0:05:48.66,Default,,0,0,0,,I meant my uncle.
+Dialogue: 0,0:05:48.74,0:05:50.90,Default,,0,0,0,,He was more of a father to me.
+Dialogue: 0,0:05:50.98,0:05:52.78,Default,,0,0,0,,And I really let him down.
+Dialogue: 0,0:05:53.62,0:05:55.62,Default,,0,0,0,,I think your uncle would be proud of you.
+Dialogue: 0,0:05:55.70,0:05:57.38,Default,,0,0,0,,Leaving your home to come help us?
+Dialogue: 0,0:05:57.46,0:05:58.50,Default,,0,0,0,,That's hard.
+Dialogue: 0,0:05:59.54,0:06:01.02,Default,,0,0,0,,It wasn't that hard.
+Dialogue: 0,0:06:01.10,0:06:04.06,Default,,0,0,0,,Really? You didn't leave behind\Nanyone you cared about?
+Dialogue: 0,0:06:04.18,0:06:07.42,Default,,0,0,0,,Well, I did have a girlfriend, Mai.
+Dialogue: 0,0:06:07.50,0:06:09.70,Default,,0,0,0,,That gloomy girl who sighs a lot?
+Dialogue: 0,0:06:09.78,0:06:10.82,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:06:12.30,0:06:14.90,Default,,0,0,0,,Everyone in the Fire Nation\Nthinks I'm a traitor.
+Dialogue: 0,0:06:14.98,0:06:16.58,Default,,0,0,0,,I couldn't drag her into it.
+Dialogue: 0,0:06:18.14,0:06:20.14,Default,,0,0,0,,My first girlfriend turned into the moon.
+Dialogue: 0,0:06:21.50,0:06:22.70,Default,,0,0,0,,That's rough, buddy.
+Dialogue: 0,0:06:35.58,0:06:37.26,Default,,0,0,0,,There it is.
+Dialogue: 0,0:06:37.86,0:06:39.94,Default,,0,0,0,,There's plenty of\Nsteam to keep us covered.
+Dialogue: 0,0:06:40.02,0:06:42.06,Default,,0,0,0,,As long as we're quiet,\Nwe should be able to navigate
+Dialogue: 0,0:06:42.14,0:06:43.66,Default,,0,0,0,,through it without being caught.
+Dialogue: 0,0:06:46.58,0:06:48.34,Default,,0,0,0,,♪
+Dialogue: 0,0:07:02.14,0:07:03.34,Default,,0,0,0,,We're going down.
+Dialogue: 0,0:07:03.42,0:07:04.78,Default,,0,0,0,,The balloon's not working anymore.
+Dialogue: 0,0:07:05.98,0:07:08.26,Default,,0,0,0,,The air outside\Nis just as hot as the air inside,
+Dialogue: 0,0:07:08.34,0:07:09.78,Default,,0,0,0,,so we can't fly.
+Dialogue: 0,0:07:10.30,0:07:11.30,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:07:11.38,0:07:13.02,Default,,0,0,0,,So what are we supposed to do?
+Dialogue: 0,0:07:13.10,0:07:15.38,Default,,0,0,0,,I don't know. Crash landing?
+Dialogue: 0,0:07:31.34,0:07:32.98,Default,,0,0,0,,How are we gonna get off the island
+Dialogue: 0,0:07:33.06,0:07:34.26,Default,,0,0,0,,if the balloon won't work?
+Dialogue: 0,0:07:34.34,0:07:35.78,Default,,0,0,0,,We'll figure something out.
+Dialogue: 0,0:07:35.86,0:07:37.86,Default,,0,0,0,,I suspected it might be a one-way ticket.
+Dialogue: 0,0:07:37.94,0:07:40.70,Default,,0,0,0,,You knew this would happen\Nand you wanted to come anyway?
+Dialogue: 0,0:07:40.78,0:07:43.82,Default,,0,0,0,,My dad might be here.\NI had to come and see.
+Dialogue: 0,0:07:43.90,0:07:46.10,Default,,0,0,0,,Uncle always said I never\Nthought things through.
+Dialogue: 0,0:07:46.18,0:07:47.86,Default,,0,0,0,,But this?
+Dialogue: 0,0:07:47.94,0:07:49.58,Default,,0,0,0,,This is just crazy!
+Dialogue: 0,0:07:49.66,0:07:52.62,Default,,0,0,0,,Hey, I never wanted you\Nto come along in the first place.
+Dialogue: 0,0:07:52.70,0:07:55.38,Default,,0,0,0,,And for the record,\NI always think things through.
+Dialogue: 0,0:07:55.46,0:07:57.18,Default,,0,0,0,,But my plans haven't exactly worked.
+Dialogue: 0,0:07:57.26,0:07:59.18,Default,,0,0,0,,So this time, I'm playing it by ear.
+Dialogue: 0,0:07:59.26,0:08:00.38,Default,,0,0,0,,So there!
+Dialogue: 0,0:08:00.46,0:08:01.86,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:04.42,0:08:06.26,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:08:06.34,0:08:09.66,Default,,0,0,0,,It doesn't work anyway, and\Nwe don't want anyone to find it.
+Dialogue: 0,0:08:09.74,0:08:12.30,Default,,0,0,0,,I hope you know what you're doing.
+Dialogue: 0,0:08:12.38,0:08:13.94,Default,,0,0,0,,There's no turning back now.
+Dialogue: 0,0:08:26.14,0:08:27.94,Default,,0,0,0,,I hope these disguises work.
+Dialogue: 0,0:08:28.02,0:08:30.98,Default,,0,0,0,,We just need to lay low and\Nfind my dad as soon as possible.
+Dialogue: 0,0:08:33.30,0:08:35.06,Default,,0,0,0,,Guards! There's a scuffle in the yard.
+Dialogue: 0,0:08:35.14,0:08:36.34,Default,,0,0,0,,Come on!
+Dialogue: 0,0:08:36.98,0:08:39.78,Default,,0,0,0,,♪
+Dialogue: 0,0:08:44.06,0:08:47.18,Default,,0,0,0,,I didn't do anything.\NI'm going back to my cell.
+Dialogue: 0,0:08:48.86,0:08:50.70,Default,,0,0,0,,Stop right there, Chit Sang!
+Dialogue: 0,0:08:52.94,0:08:54.58,Default,,0,0,0,,We can't blow our cover.
+Dialogue: 0,0:08:56.54,0:08:58.94,Default,,0,0,0,,I've had it with your unruly behavior.
+Dialogue: 0,0:08:59.02,0:09:00.46,Default,,0,0,0,,What did I do?
+Dialogue: 0,0:09:00.54,0:09:03.66,Default,,0,0,0,,He wants to know what he did.\NIsn't that cute?
+Dialogue: 0,0:09:06.78,0:09:09.66,Default,,0,0,0,,- Yeah, very cute, sir.\N- Super cute.
+Dialogue: 0,0:09:10.38,0:09:13.50,Default,,0,0,0,,You didn't bow down\Nwhen I walked by, Chit Sang.
+Dialogue: 0,0:09:13.58,0:09:15.86,Default,,0,0,0,,What? That's not a prison rule.
+Dialogue: 0,0:09:15.94,0:09:17.06,Default,,0,0,0,,Do it!
+Dialogue: 0,0:09:18.06,0:09:19.10,Default,,0,0,0,,Make me.
+Dialogue: 0,0:09:34.70,0:09:38.58,Default,,0,0,0,,Firebending is prohibited.\NYou're goin' in the cooler.
+Dialogue: 0,0:09:40.22,0:09:42.30,Default,,0,0,0,,You! Help me take him in.
+Dialogue: 0,0:09:42.90,0:09:44.50,Default,,0,0,0,,Meet back here in an hour.
+Dialogue: 0,0:09:44.86,0:09:48.14,Default,,0,0,0,,♪
+Dialogue: 0,0:09:55.42,0:09:57.46,Default,,0,0,0,,The warden will deal with you soon.
+Dialogue: 0,0:10:01.94,0:10:03.82,Default,,0,0,0,,Can you believe this guy?
+Dialogue: 0,0:10:03.90,0:10:06.02,Default,,0,0,0,,Prisoners! Am I right?
+Dialogue: 0,0:10:06.10,0:10:07.94,Default,,0,0,0,,Tell me about it.
+Dialogue: 0,0:10:10.94,0:10:12.98,Default,,0,0,0,,Ha-ha! Hey, new guy!
+Dialogue: 0,0:10:13.06,0:10:15.30,Default,,0,0,0,,I know it's the rule to have\Nyour helmet on at all times,
+Dialogue: 0,0:10:15.38,0:10:16.82,Default,,0,0,0,,but this is the lounge.
+Dialogue: 0,0:10:16.90,0:10:18.10,Default,,0,0,0,,Relax!
+Dialogue: 0,0:10:18.18,0:10:20.02,Default,,0,0,0,,But what if there's an incident?
+Dialogue: 0,0:10:20.10,0:10:22.42,Default,,0,0,0,,If I'm not prepared, someone\Ncould strike me on the head.
+Dialogue: 0,0:10:27.38,0:10:29.62,Default,,0,0,0,,Give it a week. He'll loosen up.
+Dialogue: 0,0:10:30.26,0:10:31.82,Default,,0,0,0,,Can the new guy ask you veterans
+Dialogue: 0,0:10:31.90,0:10:33.42,Default,,0,0,0,,a few questions about the prison?
+Dialogue: 0,0:10:33.50,0:10:36.50,Default,,0,0,0,,No, you can't date the female guards.
+Dialogue: 0,0:10:36.62,0:10:39.02,Default,,0,0,0,,Trust me, you don't want to.
+Dialogue: 0,0:10:40.50,0:10:42.22,Default,,0,0,0,,No, that's not it.
+Dialogue: 0,0:10:42.30,0:10:43.94,Default,,0,0,0,,The Boiling Rock.
+Dialogue: 0,0:10:44.02,0:10:46.66,Default,,0,0,0,,It holds the Fire Nation's\Nmost dangerous criminals, right?
+Dialogue: 0,0:10:47.74,0:10:49.54,Default,,0,0,0,,So what about war prisoners?
+Dialogue: 0,0:10:53.62,0:10:56.54,Default,,0,0,0,,♪
+Dialogue: 0,0:11:09.82,0:11:11.70,Default,,0,0,0,,It sure looks cold in there.
+Dialogue: 0,0:11:11.78,0:11:13.94,Default,,0,0,0,,That's why we call it the cooler.
+Dialogue: 0,0:11:14.02,0:11:15.82,Default,,0,0,0,,He won't be firebending in there.
+Dialogue: 0,0:11:16.98,0:11:18.74,Default,,0,0,0,,It's the warden! Look alive!
+Dialogue: 0,0:11:18.82,0:11:20.74,Default,,0,0,0,,♪
+Dialogue: 0,0:11:23.42,0:11:27.74,Default,,0,0,0,,So, Chit Sang, I hear you used\Nfirebending to try to escape.
+Dialogue: 0,0:11:27.82,0:11:29.14,Default,,0,0,0,,You should know better.
+Dialogue: 0,0:11:29.22,0:11:31.46,Default,,0,0,0,,I wasn't trying to escape.
+Dialogue: 0,0:11:31.54,0:11:34.18,Default,,0,0,0,,He's lying!\NI saw him with my own eyes.
+Dialogue: 0,0:11:35.02,0:11:37.90,Default,,0,0,0,,No one has ever, ever escaped from here.
+Dialogue: 0,0:11:37.98,0:11:40.14,Default,,0,0,0,,I'd sooner jump in the boiling lake myself
+Dialogue: 0,0:11:40.22,0:11:42.06,Default,,0,0,0,,than let that record fall.
+Dialogue: 0,0:11:42.14,0:11:43.94,Default,,0,0,0,,Don't forget it.
+Dialogue: 0,0:11:44.02,0:11:45.86,Default,,0,0,0,,Now go back to your shivering.
+Dialogue: 0,0:11:54.14,0:11:57.90,Default,,0,0,0,,Hey, there, fellow guard. How goes it?
+Dialogue: 0,0:11:57.98,0:11:58.98,Default,,0,0,0,,Zuko?
+Dialogue: 0,0:11:59.06,0:12:00.06,Default,,0,0,0,,Shh!
+Dialogue: 0,0:12:00.18,0:12:02.26,Default,,0,0,0,,Listen, I asked around the lounge.
+Dialogue: 0,0:12:02.34,0:12:04.54,Default,,0,0,0,,There are no Water Tribe prisoners.
+Dialogue: 0,0:12:04.62,0:12:06.30,Default,,0,0,0,,I'm afraid your father's not here.
+Dialogue: 0,0:12:06.38,0:12:07.78,Default,,0,0,0,,What? Are you sure?
+Dialogue: 0,0:12:07.86,0:12:09.14,Default,,0,0,0,,Did you double check?
+Dialogue: 0,0:12:09.22,0:12:11.02,Default,,0,0,0,,Yeah, I'm sure.
+Dialogue: 0,0:12:11.10,0:12:13.62,Default,,0,0,0,,No. No!
+Dialogue: 0,0:12:13.98,0:12:15.50,Default,,0,0,0,,I'm really sorry, Sokka.
+Dialogue: 0,0:12:15.62,0:12:18.06,Default,,0,0,0,,So we came all this way for nothing?
+Dialogue: 0,0:12:18.14,0:12:20.14,Default,,0,0,0,,I failed... again.
+Dialogue: 0,0:12:20.82,0:12:22.54,Default,,0,0,0,,What would Uncle say?
+Dialogue: 0,0:12:24.66,0:12:28.02,Default,,0,0,0,,Sometimes clouds have two sides,\Na dark and light,
+Dialogue: 0,0:12:28.10,0:12:30.14,Default,,0,0,0,,and a silver lining in between.
+Dialogue: 0,0:12:30.22,0:12:31.90,Default,,0,0,0,,It's like a silver sandwich.
+Dialogue: 0,0:12:31.98,0:12:37.14,Default,,0,0,0,,So when life seems hard,\Ntake a bite out of the silver sandwich.
+Dialogue: 0,0:12:39.42,0:12:41.30,Default,,0,0,0,,Maybe we haven't failed after all!
+Dialogue: 0,0:12:41.38,0:12:44.02,Default,,0,0,0,,That's the spirit!\NI can't believe that worked.
+Dialogue: 0,0:12:44.10,0:12:45.86,Default,,0,0,0,,I didn't even know what I was saying.
+Dialogue: 0,0:12:45.94,0:12:47.50,Default,,0,0,0,,No, what you said made no sense at all.
+Dialogue: 0,0:12:47.58,0:12:48.58,Default,,0,0,0,,But look!
+Dialogue: 0,0:12:49.22,0:12:50.54,Default,,0,0,0,,It's Suki!
+Dialogue: 0,0:12:50.62,0:12:52.22,Default,,0,0,0,,Prisoners! Back in your cells!
+Dialogue: 0,0:13:08.98,0:13:11.50,Default,,0,0,0,,What is it? Did I do something wrong?
+Dialogue: 0,0:13:11.58,0:13:13.10,Default,,0,0,0,,You mean you don't recognize me?
+Dialogue: 0,0:13:13.18,0:13:15.22,Default,,0,0,0,,You people all look the same to me.
+Dialogue: 0,0:13:15.30,0:13:17.50,Default,,0,0,0,,Then maybe you'll recognize this.
+Dialogue: 0,0:13:22.66,0:13:25.06,Default,,0,0,0,,Sokka! It's you!
+Dialogue: 0,0:13:28.98,0:13:31.30,Default,,0,0,0,,The other Kyoshi Warriors, are they here?
+Dialogue: 0,0:13:31.38,0:13:33.26,Default,,0,0,0,,No. I don't know where they are.
+Dialogue: 0,0:13:33.34,0:13:35.26,Default,,0,0,0,,They locked me in here,\Nbecause I'm the leader.
+Dialogue: 0,0:13:35.34,0:13:38.34,Default,,0,0,0,,Well, you won't be here for long.\NI'm busting you out.
+Dialogue: 0,0:13:38.42,0:13:41.94,Default,,0,0,0,,I'm so glad to see you, Sokka.\NI knew you'd come.
+Dialogue: 0,0:13:51.26,0:13:53.58,Default,,0,0,0,,Excuse me. I need to get into that cell.
+Dialogue: 0,0:13:53.66,0:13:54.98,Default,,0,0,0,,No, you can't go in there.
+Dialogue: 0,0:13:56.18,0:13:57.58,Default,,0,0,0,,The lights are out.
+Dialogue: 0,0:13:57.66,0:13:58.90,Default,,0,0,0,,The prisoner could sneak up on you.
+Dialogue: 0,0:14:00.62,0:14:02.34,Default,,0,0,0,,Step aside, fool!
+Dialogue: 0,0:14:02.42,0:14:04.06,Default,,0,0,0,,Hey, hey, what are you doing?
+Dialogue: 0,0:14:13.30,0:14:15.38,Default,,0,0,0,,Guard, help! I think he's an imposter!
+Dialogue: 0,0:14:15.46,0:14:17.14,Default,,0,0,0,,Aah! Arrest him!
+Dialogue: 0,0:14:25.94,0:14:27.86,Default,,0,0,0,,Get him off me and arrest him!
+Dialogue: 0,0:14:33.54,0:14:34.86,Default,,0,0,0,,You're under arrest!
+Dialogue: 0,0:14:36.22,0:14:37.98,Default,,0,0,0,,Don't worry. I'll figure it out.
+Dialogue: 0,0:14:46.86,0:14:48.90,Default,,0,0,0,,Well, well, well.
+Dialogue: 0,0:14:49.42,0:14:53.18,Default,,0,0,0,,I never thought I'd find you\Nin here, Prince Zuko.
+Dialogue: 0,0:14:53.82,0:14:55.38,Default,,0,0,0,,How did you know who I am?
+Dialogue: 0,0:14:55.46,0:14:59.58,Default,,0,0,0,,How could I not?\NYou broke my niece's heart.
+Dialogue: 0,0:15:00.38,0:15:01.74,Default,,0,0,0,,You're Mai's uncle?
+Dialogue: 0,0:15:02.18,0:15:03.46,Default,,0,0,0,,I never meant to hurt her.
+Dialogue: 0,0:15:03.54,0:15:04.86,Default,,0,0,0,,Quiet!
+Dialogue: 0,0:15:04.94,0:15:09.74,Default,,0,0,0,,You're my special prisoner now.\NAnd you best behave.
+Dialogue: 0,0:15:09.82,0:15:12.54,Default,,0,0,0,,If these criminals found out who you are,
+Dialogue: 0,0:15:12.62,0:15:16.18,Default,,0,0,0,,the traitor prince\Nwho let his nation down,
+Dialogue: 0,0:15:16.26,0:15:18.54,Default,,0,0,0,,why, they'd tear you to shreds.
+Dialogue: 0,0:15:18.62,0:15:20.10,Default,,0,0,0,,So what's in it for you?
+Dialogue: 0,0:15:20.18,0:15:22.66,Default,,0,0,0,,Why don't you just tell my father\Nand collect a reward?
+Dialogue: 0,0:15:22.74,0:15:26.78,Default,,0,0,0,,In due time, believe me.\NI intend to collect.
+Dialogue: 0,0:15:37.66,0:15:39.42,Default,,0,0,0,,Good. You guys have met.
+Dialogue: 0,0:15:39.50,0:15:41.42,Default,,0,0,0,,Actually, we met a long time ago.
+Dialogue: 0,0:15:41.50,0:15:42.98,Default,,0,0,0,,We did?
+Dialogue: 0,0:15:43.06,0:15:46.14,Default,,0,0,0,,Yeah, you kinda burned down my village.
+Dialogue: 0,0:15:47.46,0:15:50.70,Default,,0,0,0,,Sorry about that.\NNice to see you again.
+Dialogue: 0,0:15:54.74,0:15:57.02,Default,,0,0,0,,So listen, I think I have an escape plan.
+Dialogue: 0,0:15:57.78,0:15:59.38,Default,,0,0,0,,I checked out the coolers again.
+Dialogue: 0,0:15:59.46,0:16:02.30,Default,,0,0,0,,The whole point of them\Nis to keep firebenders contained, right?
+Dialogue: 0,0:16:02.38,0:16:03.42,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:16:03.50,0:16:05.78,Default,,0,0,0,,So they're completely insulated and sealed
+Dialogue: 0,0:16:05.86,0:16:07.30,Default,,0,0,0,,to keep the cold in.
+Dialogue: 0,0:16:07.38,0:16:08.86,Default,,0,0,0,,Well, to keep the cold in,
+Dialogue: 0,0:16:08.94,0:16:11.22,Default,,0,0,0,,it also has to keep the heat out, right?
+Dialogue: 0,0:16:11.30,0:16:12.98,Default,,0,0,0,,Just get to the point, Sokka.
+Dialogue: 0,0:16:13.06,0:16:14.34,Default,,0,0,0,,It's a perfect boat
+Dialogue: 0,0:16:14.42,0:16:16.02,Default,,0,0,0,,for getting through the boiling water.
+Dialogue: 0,0:16:17.62,0:16:19.98,Default,,0,0,0,,The cooler as a boat? Are you sure?
+Dialogue: 0,0:16:20.06,0:16:21.82,Default,,0,0,0,,I'm telling you, it'll work.
+Dialogue: 0,0:16:23.98,0:16:25.62,Default,,0,0,0,,I walked around the perimeter.
+Dialogue: 0,0:16:25.70,0:16:28.38,Default,,0,0,0,,There's a blind spot\Nbetween two guard towers.
+Dialogue: 0,0:16:28.46,0:16:30.42,Default,,0,0,0,,It's the perfect launching point.
+Dialogue: 0,0:16:31.42,0:16:33.26,Default,,0,0,0,,I already tested it out.
+Dialogue: 0,0:16:33.38,0:16:35.34,Default,,0,0,0,,We'll roll the cooler into the water
+Dialogue: 0,0:16:35.46,0:16:38.62,Default,,0,0,0,,and just float with the current.\NIt'll take us straight across.
+Dialogue: 0,0:16:38.74,0:16:41.10,Default,,0,0,0,,As long as we don't make a sound,\Nno one will notice.
+Dialogue: 0,0:16:41.22,0:16:43.30,Default,,0,0,0,,And bing, bang, boom, we're home free!
+Dialogue: 0,0:16:43.38,0:16:45.58,Default,,0,0,0,,But how are you gonna get the cooler out?
+Dialogue: 0,0:16:45.66,0:16:48.26,Default,,0,0,0,,Yeah, how are you\Ngonna get the cooler out?
+Dialogue: 0,0:16:50.58,0:16:53.38,Default,,0,0,0,,What? We didn't... We didn't say that!
+Dialogue: 0,0:16:53.46,0:16:54.94,Default,,0,0,0,,Yeah, you heard wrong.
+Dialogue: 0,0:16:55.02,0:16:58.10,Default,,0,0,0,,I heard you hatching\Nan escape plan, and I want in.
+Dialogue: 0,0:16:58.18,0:16:59.94,Default,,0,0,0,,There's nothing to get in on.
+Dialogue: 0,0:17:00.02,0:17:03.82,Default,,0,0,0,,Yeah, the only thing\Nwe're hatching is... an egg?
+Dialogue: 0,0:17:05.74,0:17:07.54,Default,,0,0,0,,Okay, well, I come with you,
+Dialogue: 0,0:17:07.66,0:17:09.82,Default,,0,0,0,,or the warden hears about this egg, too.
+Dialogue: 0,0:17:09.94,0:17:11.82,Default,,0,0,0,,I guess we have no choice.
+Dialogue: 0,0:17:11.90,0:17:13.42,Default,,0,0,0,,Okay, you're in.
+Dialogue: 0,0:17:13.50,0:17:16.38,Default,,0,0,0,,Now, first we need someone\Nto unbolt the cooler
+Dialogue: 0,0:17:16.50,0:17:17.90,Default,,0,0,0,,from the inside.
+Dialogue: 0,0:17:18.86,0:17:20.78,Default,,0,0,0,,I can get you inside.
+Dialogue: 0,0:17:28.34,0:17:30.14,Default,,0,0,0,,Hey, what are you? Stupid?
+Dialogue: 0,0:17:30.22,0:17:31.66,Default,,0,0,0,,Watch where you're going!
+Dialogue: 0,0:17:33.34,0:17:35.42,Default,,0,0,0,,Hey, you watch who you're shoving!
+Dialogue: 0,0:17:37.86,0:17:40.42,Default,,0,0,0,,I think you mean whom I'm shoving.
+Dialogue: 0,0:17:50.90,0:17:52.74,Default,,0,0,0,,I need backup over here!
+Dialogue: 0,0:17:57.58,0:18:00.10,Default,,0,0,0,,No firebending. Into the cooler!
+Dialogue: 0,0:18:05.82,0:18:07.74,Default,,0,0,0,,♪
+Dialogue: 0,0:18:20.26,0:18:21.74,Default,,0,0,0,,I can take you back to your cell
+Dialogue: 0,0:18:21.82,0:18:23.18,Default,,0,0,0,,if you've learned your lesson.
+Dialogue: 0,0:18:25.86,0:18:29.02,Default,,0,0,0,,Yes, I have. Completely.
+Dialogue: 0,0:18:30.38,0:18:31.86,Default,,0,0,0,,I got Suki and Chit Sang
+Dialogue: 0,0:18:31.94,0:18:33.50,Default,,0,0,0,,out of their cells a few minutes ago.
+Dialogue: 0,0:18:33.58,0:18:36.10,Default,,0,0,0,,They'll be waiting for us at the shore.
+Dialogue: 0,0:18:36.18,0:18:37.98,Default,,0,0,0,,Someone's coming!
+Dialogue: 0,0:18:38.06,0:18:40.74,Default,,0,0,0,,Yeah, new arrivals coming in at dawn.
+Dialogue: 0,0:18:40.82,0:18:44.22,Default,,0,0,0,,-Anybody interesting?\N-Nah, just the usual.
+Dialogue: 0,0:18:44.30,0:18:47.06,Default,,0,0,0,,Some robbers, couple of traitors,\Nsome war prisoners.
+Dialogue: 0,0:18:47.14,0:18:49.26,Default,,0,0,0,,Though I did hear there might be a pirate.
+Dialogue: 0,0:18:49.34,0:18:50.38,Default,,0,0,0,,No foolin'!
+Dialogue: 0,0:18:50.46,0:18:53.58,Default,,0,0,0,,War prisoners. It could be your father.
+Dialogue: 0,0:18:54.22,0:18:55.38,Default,,0,0,0,,I know.
+Dialogue: 0,0:18:55.46,0:18:57.58,Default,,0,0,0,,Well, what should we do?
+Dialogue: 0,0:18:57.66,0:19:00.14,Default,,0,0,0,,Are we going ahead with the plan\Nor are we waiting another night?
+Dialogue: 0,0:19:00.22,0:19:01.50,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:19:01.58,0:19:03.90,Default,,0,0,0,,Is it right for me to risk Suki's freedom,
+Dialogue: 0,0:19:03.98,0:19:05.22,Default,,0,0,0,,all of our freedom,
+Dialogue: 0,0:19:05.30,0:19:07.46,Default,,0,0,0,,on the slim chance\Nthat my dad is gonna show up?
+Dialogue: 0,0:19:07.54,0:19:08.78,Default,,0,0,0,,It's your call, Sokka.
+Dialogue: 0,0:19:11.98,0:19:14.22,Default,,0,0,0,,♪
+Dialogue: 0,0:19:18.94,0:19:20.86,Default,,0,0,0,,Took you guys long enough.
+Dialogue: 0,0:19:20.94,0:19:22.54,Default,,0,0,0,,This here's my girl and my best buddy.
+Dialogue: 0,0:19:22.62,0:19:23.70,Default,,0,0,0,,They're coming, too.
+Dialogue: 0,0:19:23.78,0:19:25.98,Default,,0,0,0,,Fine. Everybody in the cooler.
+Dialogue: 0,0:19:26.06,0:19:27.06,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:19:27.18,0:19:29.10,Default,,0,0,0,,♪
+Dialogue: 0,0:19:35.26,0:19:36.54,Default,,0,0,0,,Are you sure you wanna go?
+Dialogue: 0,0:19:36.66,0:19:38.82,Default,,0,0,0,,You're the one who said\Nyou wanted to redeem yourself,
+Dialogue: 0,0:19:38.90,0:19:40.46,Default,,0,0,0,,redeem your honor.
+Dialogue: 0,0:19:40.54,0:19:42.50,Default,,0,0,0,,Rescuing your dad is your chance.
+Dialogue: 0,0:19:42.58,0:19:43.82,Default,,0,0,0,,Your dad?
+Dialogue: 0,0:19:44.74,0:19:47.30,Default,,0,0,0,,If I had just cut my losses\Nat the invasion,
+Dialogue: 0,0:19:47.38,0:19:49.58,Default,,0,0,0,,maybe we wouldn't be in this mess.
+Dialogue: 0,0:19:49.66,0:19:51.06,Default,,0,0,0,,Maybe sometimes it's just better
+Dialogue: 0,0:19:51.14,0:19:52.82,Default,,0,0,0,,to call it quits before you fail.
+Dialogue: 0,0:19:52.90,0:19:54.06,Default,,0,0,0,,No, it's not.
+Dialogue: 0,0:19:54.18,0:19:55.98,Default,,0,0,0,,Look, Sokka, you're going to fail a lot
+Dialogue: 0,0:19:56.06,0:19:57.46,Default,,0,0,0,,before things work out.
+Dialogue: 0,0:19:57.54,0:19:59.50,Default,,0,0,0,,That's supposed to make me feel better?
+Dialogue: 0,0:19:59.58,0:20:01.06,Default,,0,0,0,,Even though you'll probably fail
+Dialogue: 0,0:20:01.14,0:20:02.98,Default,,0,0,0,,over and over and over again...
+Dialogue: 0,0:20:03.06,0:20:06.62,Default,,0,0,0,,-Seriously, not helping.\N-...you have to try every time.
+Dialogue: 0,0:20:06.70,0:20:09.54,Default,,0,0,0,,You can't quit because\Nyou're afraid you might fail.
+Dialogue: 0,0:20:09.62,0:20:12.86,Default,,0,0,0,,Hey, if you two are done cuddling,\Ncan we get a move on?
+Dialogue: 0,0:20:14.06,0:20:16.02,Default,,0,0,0,,No, I'm staying.
+Dialogue: 0,0:20:16.10,0:20:20.02,Default,,0,0,0,,You guys go. You've been here long enough.
+Dialogue: 0,0:20:20.10,0:20:22.06,Default,,0,0,0,,I'm not leaving without you, Sokka.
+Dialogue: 0,0:20:22.14,0:20:23.42,Default,,0,0,0,,I'm staying, too.
+Dialogue: 0,0:20:23.50,0:20:25.18,Default,,0,0,0,,Not me. I'm out.
+Dialogue: 0,0:20:25.26,0:20:26.46,Default,,0,0,0,,Let's roll, baby.
+Dialogue: 0,0:20:28.42,0:20:30.58,Default,,0,0,0,,We gave up\Nour only chance of escaping.
+Dialogue: 0,0:20:31.42,0:20:34.06,Default,,0,0,0,,I hope we haven't\Njust made a huge mistake.
+Dialogue: 0,0:20:44.54,0:20:46.94,Default,,0,0,0,,This current is so slow.
+Dialogue: 0,0:20:48.38,0:20:50.30,Default,,0,0,0,,I can use this to paddle.
+Dialogue: 0,0:21:03.06,0:21:06.50,Default,,0,0,0,,Guards, secure the perimeter\Nand lock down the prisoners!
+Dialogue: 0,0:21:06.58,0:21:07.62,Default,,0,0,0,,Now!
+Dialogue: 0,0:21:13.46,0:21:15.78,Default,,0,0,0,,The plan failed! They're caught!
+Dialogue: 0,0:21:16.54,0:21:19.22,Default,,0,0,0,,Get the fugitives\Nand throw them in the cooler!
+Dialogue: 0,0:21:19.30,0:21:21.58,Default,,0,0,0,,They are in a cooler, sir.
+Dialogue: 0,0:21:21.66,0:21:24.46,Default,,0,0,0,,One that's bolted down\Nand not floating in the water!
+Dialogue: 0,0:21:24.54,0:21:27.70,Default,,0,0,0,,This is a lockdown!\NWe have new prisoners arriving.
+Dialogue: 0,0:21:27.78,0:21:30.34,Default,,0,0,0,,Everything must be completely secure.
+Dialogue: 0,0:21:36.18,0:21:37.82,Default,,0,0,0,,♪
+Dialogue: 0,0:21:42.82,0:21:44.34,Default,,0,0,0,,The gondola's moving.
+Dialogue: 0,0:21:47.90,0:21:50.18,Default,,0,0,0,,♪
+Dialogue: 0,0:21:54.46,0:21:55.66,Default,,0,0,0,,This is it.
+Dialogue: 0,0:22:00.38,0:22:03.10,Default,,0,0,0,,If my dad's not there,\Nwe risked everything for nothing.
+Dialogue: 0,0:22:03.18,0:22:04.46,Default,,0,0,0,,We had to.
+Dialogue: 0,0:22:05.50,0:22:07.22,Default,,0,0,0,,Come on, come on!
+Dialogue: 0,0:22:10.38,0:22:11.50,Default,,0,0,0,,Is that him?
+Dialogue: 0,0:22:11.58,0:22:14.06,Default,,0,0,0,,My dad doesn't have a nose ring.
+Dialogue: 0,0:22:16.98,0:22:18.18,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:22:21.30,0:22:23.50,Default,,0,0,0,,That's it? That can't be it.
+Dialogue: 0,0:22:23.58,0:22:25.02,Default,,0,0,0,,I'm sorry, Sokka.
+Dialogue: 0,0:22:25.10,0:22:26.66,Default,,0,0,0,,No!
+Dialogue: 0,0:22:26.90,0:22:29.94,Default,,0,0,0,,Hey, you! Get off the gondola!
+Dialogue: 0,0:22:30.02,0:22:33.38,Default,,0,0,0,,♪
+Dialogue: 0,0:22:41.22,0:22:42.30,Default,,0,0,0,,Dad.
